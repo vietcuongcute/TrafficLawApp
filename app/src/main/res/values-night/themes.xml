@@ -1,0 +1,11 @@
+<resources>
+
+    <style name="Theme.TrafficLawApp" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:statusBarColor">#1D2671</item>
+        <item name="android:navigationBarColor">#1D2671</item>
+        <item name="android:windowBackground">#F5F7FB</item>
+    </style>
+
+</resources>

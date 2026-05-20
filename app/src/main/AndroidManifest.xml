@@ -1,0 +1,27 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <application
+        android:allowBackup="true"
+        android:label="Tra cứu giao thông"
+        android:theme="@style/Theme.TrafficLawApp"
+        android:supportsRtl="true">
+        <activity android:name=".QuestionDetailActivity" />
+        <activity android:name=".QuestionListActivity" />
+
+        <activity android:name=".SignDetailActivity" />
+        <activity android:name=".SignListActivity" />
+        <activity android:name=".ViolationDetailActivity" />
+        <activity android:name=".ViolationListActivity" />
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+    </application>
+
+</manifest>

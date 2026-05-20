@@ -1,0 +1,102 @@
+[
+  {
+    "id": 1,
+    "question": "Khi gặp đèn tín hiệu giao thông màu đỏ, người điều khiển phương tiện phải làm gì?",
+    "answerA": "Tăng tốc đi nhanh qua giao lộ",
+    "answerB": "Dừng lại trước vạch dừng",
+    "answerC": "Bấm còi rồi tiếp tục đi",
+    "answerD": "Chỉ dừng nếu có cảnh sát giao thông",
+    "correct": "B",
+    "explanation": "Đèn đỏ yêu cầu người tham gia giao thông dừng lại trước vạch dừng hoặc trước đèn tín hiệu."
+  },
+  {
+    "id": 2,
+    "question": "Người điều khiển xe máy có bắt buộc đội mũ bảo hiểm không?",
+    "answerA": "Có, khi tham gia giao thông trên đường bộ",
+    "answerB": "Không cần nếu đi gần nhà",
+    "answerC": "Chỉ cần đội khi đi ban đêm",
+    "answerD": "Chỉ người ngồi sau mới cần đội",
+    "correct": "A",
+    "explanation": "Người điều khiển và người ngồi trên xe mô tô, xe máy phải đội mũ bảo hiểm đúng quy cách."
+  },
+  {
+    "id": 3,
+    "question": "Khi muốn chuyển làn đường, người lái xe cần làm gì trước?",
+    "answerA": "Chuyển ngay nếu thấy đường trống",
+    "answerB": "Bấm còi liên tục",
+    "answerC": "Quan sát, bật tín hiệu báo hướng rẽ và chỉ chuyển làn khi an toàn",
+    "answerD": "Tăng tốc để vượt xe bên cạnh",
+    "correct": "C",
+    "explanation": "Chuyển làn cần quan sát, báo tín hiệu và đảm bảo an toàn cho các phương tiện khác."
+  },
+  {
+    "id": 4,
+    "question": "Biển báo hình tròn viền đỏ thường thuộc nhóm biển nào?",
+    "answerA": "Biển chỉ dẫn",
+    "answerB": "Biển cấm",
+    "answerC": "Biển hiệu lệnh",
+    "answerD": "Biển phụ",
+    "correct": "B",
+    "explanation": "Phần lớn biển báo hình tròn viền đỏ là biển cấm, dùng để báo các điều cấm người tham gia giao thông không được vi phạm."
+  },
+  {
+    "id": 5,
+    "question": "Khi đi qua khu vực trường học, người điều khiển phương tiện nên làm gì?",
+    "answerA": "Tăng tốc để đi nhanh qua",
+    "answerB": "Giảm tốc độ, chú ý quan sát trẻ em qua đường",
+    "answerC": "Bấm còi liên tục",
+    "answerD": "Đi sát xe phía trước",
+    "correct": "B",
+    "explanation": "Khu vực trường học thường có học sinh qua đường, cần giảm tốc độ và quan sát cẩn thận."
+  },
+  {
+    "id": 6,
+    "question": "Khi lái xe có nồng độ cồn, người điều khiển phương tiện có thể bị xử phạt không?",
+    "answerA": "Không, nếu vẫn lái xe bình thường",
+    "answerB": "Không, nếu đi quãng đường ngắn",
+    "answerC": "Có, vì đây là hành vi nguy hiểm và bị xử phạt",
+    "answerD": "Chỉ bị nhắc nhở",
+    "correct": "C",
+    "explanation": "Lái xe khi có nồng độ cồn là hành vi nguy hiểm, có thể bị xử phạt nặng và áp dụng hình thức bổ sung theo quy định."
+  },
+  {
+    "id": 7,
+    "question": "Người đi bộ nên qua đường ở đâu?",
+    "answerA": "Bất cứ chỗ nào thuận tiện",
+    "answerB": "Qua dải phân cách",
+    "answerC": "Tại vạch kẻ đường, cầu vượt, hầm chui hoặc nơi có tín hiệu cho người đi bộ",
+    "answerD": "Ngay giữa vòng xuyến",
+    "correct": "C",
+    "explanation": "Người đi bộ cần qua đường tại nơi được phép để đảm bảo an toàn."
+  },
+  {
+    "id": 8,
+    "question": "Khi gặp xe ưu tiên đang phát tín hiệu còi, đèn theo quy định, người tham gia giao thông phải làm gì?",
+    "answerA": "Nhường đường cho xe ưu tiên",
+    "answerB": "Đi song song với xe ưu tiên",
+    "answerC": "Tăng tốc chạy trước",
+    "answerD": "Chặn lại để hỏi đường",
+    "correct": "A",
+    "explanation": "Xe ưu tiên đang làm nhiệm vụ cần được nhường đường để xử lý tình huống khẩn cấp."
+  },
+  {
+    "id": 9,
+    "question": "Dừng xe, đỗ xe ở nơi có biển cấm dừng cấm đỗ có đúng không?",
+    "answerA": "Đúng nếu chỉ dừng một chút",
+    "answerB": "Đúng nếu bật đèn cảnh báo",
+    "answerC": "Không đúng, trừ trường hợp được phép theo quy định",
+    "answerD": "Đúng nếu không có cảnh sát",
+    "correct": "C",
+    "explanation": "Khu vực có biển cấm dừng, cấm đỗ thì người lái xe không được dừng đỗ trái quy định."
+  },
+  {
+    "id": 10,
+    "question": "Khi điều khiển xe trên đường trơn trượt, người lái xe nên làm gì?",
+    "answerA": "Phanh gấp liên tục",
+    "answerB": "Giữ tốc độ cao để tránh trượt",
+    "answerC": "Giảm tốc độ, giữ khoảng cách an toàn",
+    "answerD": "Đi sát xe phía trước",
+    "correct": "C",
+    "explanation": "Đường trơn cần giảm tốc độ, giữ khoảng cách và tránh thao tác đột ngột."
+  }
+]

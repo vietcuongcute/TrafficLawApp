@@ -1,0 +1,51 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:background="@drawable/bg_card"
+    android:elevation="6dp"
+    android:padding="16dp">
+
+    <ImageView
+        android:id="@+id/imgSign"
+        android:layout_width="78dp"
+        android:layout_height="78dp"
+        android:scaleType="fitCenter"
+        android:src="@drawable/ic_sign_placeholder" />
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:layout_marginStart="14dp">
+
+        <TextView
+            android:id="@+id/txtName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="#172033"
+            android:textSize="17sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/txtType"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="#3A7BD5"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:layout_marginTop="5dp" />
+
+        <TextView
+            android:id="@+id/txtMeaning"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="#667085"
+            android:textSize="14sp"
+            android:maxLines="2"
+            android:layout_marginTop="6dp" />
+
+    </LinearLayout>
+
+</LinearLayout>

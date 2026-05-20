@@ -1,0 +1,134 @@
+[
+  {
+    "id": 1,
+    "title": "Không đội mũ bảo hiểm",
+    "vehicle": "Xe máy",
+    "category": "Mũ bảo hiểm",
+    "fine": "400.000 - 600.000 đồng",
+    "points": "Không",
+    "law": "Nghị định 168/2024/NĐ-CP",
+    "description": "Người điều khiển hoặc người ngồi trên xe máy không đội mũ bảo hiểm hoặc cài quai không đúng quy cách.",
+    "severity": "Nhẹ"
+  },
+  {
+    "id": 2,
+    "title": "Vượt đèn đỏ",
+    "vehicle": "Xe máy",
+    "category": "Đèn tín hiệu",
+    "fine": "4.000.000 - 6.000.000 đồng",
+    "points": "Có thể bị trừ điểm GPLX",
+    "law": "Nghị định 168/2024/NĐ-CP",
+    "description": "Không chấp hành hiệu lệnh của đèn tín hiệu giao thông.",
+    "severity": "Nghiêm trọng"
+  },
+  {
+    "id": 3,
+    "title": "Vượt đèn đỏ",
+    "vehicle": "Ô tô",
+    "category": "Đèn tín hiệu",
+    "fine": "18.000.000 - 20.000.000 đồng",
+    "points": "Có thể bị trừ điểm GPLX",
+    "law": "Nghị định 168/2024/NĐ-CP",
+    "description": "Ô tô không chấp hành hiệu lệnh của đèn tín hiệu giao thông.",
+    "severity": "Rất nghiêm trọng"
+  },
+  {
+    "id": 4,
+    "title": "Chạy quá tốc độ 10 - 20 km/h",
+    "vehicle": "Xe máy",
+    "category": "Tốc độ",
+    "fine": "800.000 - 1.000.000 đồng",
+    "points": "Không",
+    "law": "Nghị định 168/2024/NĐ-CP",
+    "description": "Điều khiển xe máy chạy quá tốc độ quy định từ 10 km/h đến 20 km/h.",
+    "severity": "Nghiêm trọng"
+  },
+  {
+    "id": 5,
+    "title": "Chạy quá tốc độ trên 20 km/h",
+    "vehicle": "Xe máy",
+    "category": "Tốc độ",
+    "fine": "6.000.000 - 8.000.000 đồng",
+    "points": "Có thể bị trừ điểm GPLX",
+    "law": "Nghị định 168/2024/NĐ-CP",
+    "description": "Điều khiển xe máy chạy quá tốc độ quy định trên 20 km/h.",
+    "severity": "Rất nghiêm trọng"
+  },
+  {
+    "id": 6,
+    "title": "Chạy quá tốc độ 10 - 20 km/h",
+    "vehicle": "Ô tô",
+    "category": "Tốc độ",
+    "fine": "4.000.000 - 6.000.000 đồng",
+    "points": "Có thể bị trừ điểm GPLX",
+    "law": "Nghị định 168/2024/NĐ-CP",
+    "description": "Điều khiển ô tô chạy quá tốc độ quy định từ 10 km/h đến 20 km/h.",
+    "severity": "Nghiêm trọng"
+  },
+  {
+    "id": 7,
+    "title": "Có nồng độ cồn khi lái xe",
+    "vehicle": "Ô tô",
+    "category": "Nồng độ cồn",
+    "fine": "6.000.000 - 8.000.000 đồng",
+    "points": "Có thể bị trừ điểm GPLX",
+    "law": "Nghị định 168/2024/NĐ-CP",
+    "description": "Điều khiển ô tô khi trong máu hoặc hơi thở có nồng độ cồn.",
+    "severity": "Rất nghiêm trọng"
+  },
+  {
+    "id": 8,
+    "title": "Có nồng độ cồn mức cao",
+    "vehicle": "Xe máy",
+    "category": "Nồng độ cồn",
+    "fine": "8.000.000 - 10.000.000 đồng",
+    "points": "Có thể bị trừ điểm GPLX",
+    "law": "Nghị định 168/2024/NĐ-CP",
+    "description": "Điều khiển xe máy có nồng độ cồn vượt ngưỡng cho phép.",
+    "severity": "Rất nghiêm trọng"
+  },
+  {
+    "id": 9,
+    "title": "Đi ngược chiều",
+    "vehicle": "Ô tô",
+    "category": "Làn đường",
+    "fine": "18.000.000 - 20.000.000 đồng",
+    "points": "Có thể bị trừ điểm GPLX",
+    "law": "Nghị định 168/2024/NĐ-CP",
+    "description": "Đi ngược chiều trên đường một chiều hoặc đường có biển cấm đi ngược chiều.",
+    "severity": "Rất nghiêm trọng"
+  },
+  {
+    "id": 10,
+    "title": "Không mang giấy phép lái xe",
+    "vehicle": "Xe máy",
+    "category": "Giấy tờ",
+    "fine": "200.000 - 300.000 đồng",
+    "points": "Không",
+    "law": "Nghị định 168/2024/NĐ-CP",
+    "description": "Người điều khiển phương tiện không mang theo giấy phép lái xe phù hợp.",
+    "severity": "Nhẹ"
+  },
+  {
+    "id": 11,
+    "title": "Dừng đỗ xe sai quy định",
+    "vehicle": "Ô tô",
+    "category": "Dừng đỗ",
+    "fine": "800.000 - 1.000.000 đồng",
+    "points": "Không",
+    "law": "Nghị định 168/2024/NĐ-CP",
+    "description": "Dừng xe, đỗ xe không đúng nơi quy định gây cản trở giao thông.",
+    "severity": "Nhẹ"
+  },
+  {
+    "id": 12,
+    "title": "Người đi bộ qua đường sai nơi quy định",
+    "vehicle": "Người đi bộ",
+    "category": "Người đi bộ",
+    "fine": "150.000 - 250.000 đồng",
+    "points": "Không áp dụng",
+    "law": "Nghị định 168/2024/NĐ-CP",
+    "description": "Người đi bộ qua đường không đúng nơi quy định hoặc vượt qua dải phân cách.",
+    "severity": "Nhẹ"
+  }
+]

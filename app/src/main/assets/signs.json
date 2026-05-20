@@ -1,0 +1,98 @@
+[
+  {
+    "id": 1,
+    "name": "Cấm đi ngược chiều",
+    "type": "Biển cấm",
+    "image": "sign_no_entry",
+    "meaning": "Cấm các loại xe đi vào theo chiều đặt biển.",
+    "note": "Thường đặt ở đầu đường một chiều."
+  },
+  {
+    "id": 2,
+    "name": "Cấm rẽ trái",
+    "type": "Biển cấm",
+    "image": "sign_no_left",
+    "meaning": "Cấm các phương tiện rẽ trái tại vị trí đặt biển.",
+    "note": "Người lái xe phải đi theo hướng khác được phép."
+  },
+  {
+    "id": 3,
+    "name": "Tốc độ tối đa 50 km/h",
+    "type": "Biển cấm",
+    "image": "sign_speed_50",
+    "meaning": "Báo tốc độ tối đa cho phép là 50 km/h.",
+    "note": "Không được chạy vượt quá tốc độ ghi trên biển."
+  },
+  {
+    "id": 4,
+    "name": "Đường người đi bộ cắt ngang",
+    "type": "Biển nguy hiểm",
+    "image": "sign_pedestrian_crossing",
+    "meaning": "Cảnh báo phía trước có người đi bộ thường xuyên qua đường.",
+    "note": "Cần giảm tốc độ và quan sát."
+  },
+  {
+    "id": 5,
+    "name": "Giao nhau với đường ưu tiên",
+    "type": "Biển nguy hiểm",
+    "image": "sign_priority_cross",
+    "meaning": "Cảnh báo phía trước giao nhau với đường ưu tiên.",
+    "note": "Chú ý nhường đường theo quy định."
+  },
+  {
+    "id": 6,
+    "name": "Đường trơn",
+    "type": "Biển nguy hiểm",
+    "image": "sign_slippery",
+    "meaning": "Cảnh báo đoạn đường có thể trơn trượt.",
+    "note": "Nên giảm tốc độ, tránh phanh gấp."
+  },
+  {
+    "id": 7,
+    "name": "Hướng đi thẳng phải theo",
+    "type": "Biển hiệu lệnh",
+    "image": "sign_go_straight",
+    "meaning": "Bắt buộc phương tiện đi thẳng.",
+    "note": "Không được rẽ trái hoặc rẽ phải tại vị trí đặt biển."
+  },
+  {
+    "id": 8,
+    "name": "Vòng xuyến",
+    "type": "Biển hiệu lệnh",
+    "image": "sign_roundabout",
+    "meaning": "Bắt buộc phương tiện đi vòng theo chiều mũi tên.",
+    "note": "Quan sát xe đang lưu thông trong vòng xuyến."
+  },
+  {
+    "id": 9,
+    "name": "Đường dành cho người đi bộ",
+    "type": "Biển hiệu lệnh",
+    "image": "sign_pedestrian_only",
+    "meaning": "Báo phần đường dành riêng cho người đi bộ.",
+    "note": "Phương tiện cơ giới không được đi vào nếu không được phép."
+  },
+  {
+    "id": 10,
+    "name": "Bến xe buýt",
+    "type": "Biển chỉ dẫn",
+    "image": "sign_bus_stop",
+    "meaning": "Chỉ dẫn vị trí bến xe buýt hoặc điểm dừng xe buýt.",
+    "note": "Không dừng đỗ gây cản trở xe buýt."
+  },
+  {
+    "id": 11,
+    "name": "Nơi đỗ xe",
+    "type": "Biển chỉ dẫn",
+    "image": "sign_parking",
+    "meaning": "Chỉ dẫn khu vực được phép đỗ xe.",
+    "note": "Cần tuân thủ vạch kẻ và quy định tại khu vực."
+  },
+  {
+    "id": 12,
+    "name": "Bệnh viện",
+    "type": "Biển chỉ dẫn",
+    "image": "sign_hospital",
+    "meaning": "Chỉ dẫn vị trí hoặc hướng đến bệnh viện.",
+    "note": "Chú ý xe cấp cứu khi lưu thông gần khu vực này."
+  }
+]

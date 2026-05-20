@@ -1,0 +1,66 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_screen">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_gradient"
+            android:orientation="vertical"
+            android:padding="24dp">
+
+            <TextView
+                android:id="@+id/txtTitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="#FFFFFF"
+                android:textSize="28sp"
+                android:textStyle="bold"
+                android:layout_marginTop="36dp" />
+
+            <TextView
+                android:id="@+id/txtSeverity"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="#E6F6FF"
+                android:textSize="15sp"
+                android:textStyle="bold"
+                android:layout_marginTop="8dp" />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="18dp">
+
+            <TextView style="@style/DetailLabel" android:text="Phương tiện" />
+            <TextView android:id="@+id/txtVehicle" style="@style/DetailValue" />
+
+            <TextView style="@style/DetailLabel" android:text="Nhóm lỗi" />
+            <TextView android:id="@+id/txtCategory" style="@style/DetailValue" />
+
+            <TextView style="@style/DetailLabel" android:text="Mức phạt" />
+            <TextView android:id="@+id/txtFine" style="@style/DetailValueBig" />
+
+            <TextView style="@style/DetailLabel" android:text="Điểm GPLX / hình thức bổ sung" />
+            <TextView android:id="@+id/txtPoints" style="@style/DetailValue" />
+
+            <TextView style="@style/DetailLabel" android:text="Căn cứ pháp lý" />
+            <TextView android:id="@+id/txtLaw" style="@style/DetailValue" />
+
+            <TextView style="@style/DetailLabel" android:text="Mô tả" />
+            <TextView android:id="@+id/txtDescription" style="@style/DetailValue" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</ScrollView>
